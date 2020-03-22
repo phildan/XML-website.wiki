@@ -17,10 +17,10 @@
     ` <html ⚡>`
         `<head>`
         
-         ### Critical data
+### Critical data
         `<meta name="description" content="This is the AMP Boilerplate.">`
 
-          ### Critcal data
+### Critcal data
           `<link rel="canonical" href=".">`
           `<title>My AMP Page</title>`
         `</head>`
