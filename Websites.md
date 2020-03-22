@@ -14,13 +14,12 @@
     `</html>`
 
 ## SEO
+### Critical meta information    
     ` <html ⚡>`
         `<head>`
-        
-### Critical data
         `<meta name="description" content="This is the AMP Boilerplate.">`
 
-### Critcal data
+### Critcal canonicals
           `<link rel="canonical" href=".">`
           `<title>My AMP Page</title>`
         `</head>`
